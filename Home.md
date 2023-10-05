@@ -19,6 +19,7 @@
 
 ### Tools
 * [GitHub Docs](https://docs.github.com/en/get-started/quickstart)
+* [GitHub Project Roadmap](https://github.com/github/roadmap/projects?query=is%3Aopen)
 
 ### Fall 2022 Projects
 * [Donaldson](https://www.donaldson.com/), [Twitter Sentiment Analysis](https://github.com/agarcia169/4306-Donaldson-Project)
