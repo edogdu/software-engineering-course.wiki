@@ -27,9 +27,9 @@
       8. Legal
    4. System models
       1. Scenarios
-      2. Use case model 
-      3. Object model
-      4. Dynamic model (Sequence, State-Chart, Activity diagrams)
+      2. Use case model (UML Use Case diagram)
+      3. Object model (UML Class diagrams)
+      4. Dynamic model (UML Sequence, UML State-Chart, UML Activity diagrams)
       5. User interface—navigational paths and screen mock-ups
 4. Glossary
 ### References:
