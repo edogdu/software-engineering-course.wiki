@@ -29,7 +29,7 @@
       1. Scenarios
       2. Use case model 
       3. Object model
-      4. Dynamic model
+      4. Dynamic model (Sequence, State-Chart, Activity diagrams)
       5. User interface—navigational paths and screen mock-ups
 4. Glossary
 ### References:
