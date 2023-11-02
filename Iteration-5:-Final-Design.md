@@ -1,3 +1,5 @@
+A final update on the design:
+
 The results of the system design process are recorded in the **System Design Document** (SDD). This document completely describes the system at the architecture level, including subsystems and their services, hardware mapping, data management, access control, global software control structure, and boundary conditions. The SDD should define a virtual machine that implements all requirements in the RAD, and it should provide a foundational guide for further implementation details all the way to an executable solution.
 
 Note that the SDD is a "live" document that should be incrementally expanded and refined during review cycles.
@@ -7,7 +9,7 @@ Note that the SDD is a "live" document that should be incrementally expanded and
 The audience for the SDD includes the software architect and lead members (liaisons) from each subsystem development team.
 
 ## To do:
-1. Complete Software Design Ddocument (SDD) (below) and submit a PDF copy to **Blackboard**,
+1. Complete Software Design Ddocument (SDD) (below) in regard to comments from the previous iteration, and submit a PDF copy to **Blackboard**,
 2. Continue implementation,
    1. Actively use GitHub for (a) source code development, (b) project management, (c) issue resolution. These will be graded according to individual team members' activity and participation.
    2. Update wiki pages for requirement and design changes during development.
@@ -21,7 +23,7 @@ The audience for the SDD includes the software architect and lead members (liais
    4. References
    5. Overview
 2. **Current software architecture**<br/>
-   _Explain the existing system (if you do not have, skip)._
+   _Explain the existing system (if there is no existing system, you are designing a new system, then skip this part)._
 3. **Proposed software architecture**
    1. Overview
    2. Subsystem decomposition<br/>
@@ -38,10 +40,12 @@ The audience for the SDD includes the software architect and lead members (liais
       _List and describe the boundary conditions: startup, shutdown, and error behavior of the system._
 4. **Subsystem services**<br/>
       _UML Class Diagram for each subsystem in 3.ii_
+5. Implementation
+   - List the code structure (GitHub subfolders) here with brief description of each subfolder, and main responsible developers for each.
 - Glossary
 
 Appendix. Project Plan
-- Project tasks (product backlog) and time needed to implement with a deadline.
+- Project tasks (product backlog) and time needed to implement with a deadline. Include a snapshot view of the roadmap from project timeline.
 
 _Reference._
 - [SDD explanations](https://www.cs.fsu.edu/~lacher/courses/COP3331/sdd.html).
