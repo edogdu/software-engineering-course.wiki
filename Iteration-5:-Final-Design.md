@@ -40,7 +40,7 @@ The audience for the SDD includes the software architect and lead members (liais
       _List and describe the boundary conditions: startup, shutdown, and error behavior of the system._
 4. **Subsystem services**<br/>
       _UML Class Diagram for each subsystem in 3.ii_
-5. Implementation
+5. **Implementation**
    - List the code structure (GitHub subfolders) here with brief description of each subfolder, and main responsible developers for each.
 - Glossary
 
