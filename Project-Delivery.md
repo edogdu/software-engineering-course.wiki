@@ -9,6 +9,7 @@ B) The first page at the wiki should give a brief description of the project, te
 1. **installation.pdf**: In this document you will report the following: Cover; Introduction (short description of the project); Software (list the modules/programs, their purpose and report which team members developed those parts as a table); Installation Instructions (explain the steps for how to install and run the system)
 1. **user_manual.pdf**: A document detailing how the software should be used.
 1. **presentation.pdf**: Project presentation slides.
+1. **Demo Video link**: Make a 10 minutes video recording of your demo/presentation and post the link here (YouTube, Google Drive, or GitHub link works).
 
 C) **Code**: Your code section in GitHub should be complete and clean with subdirectories as subsystems, and all code is clean and commented.
 
