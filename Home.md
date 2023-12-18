@@ -22,9 +22,11 @@
 * [GitHub Docs](https://docs.github.com/en/get-started/quickstart)
 * [GitHub Project Roadmap](https://github.com/github/roadmap/projects?query=is%3Aopen)
 
-### Fall 2022 Projects
+### Fall 2023 Projects
 * [Shannon](https://www.shannonhealth.com/), [Team Understood](https://github.com/bturney1/Understood-ShannonProject/wiki)
 * [Barrios](https://www.barrios.com/), [To The Moon!](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/wiki)
+* [Barrios](https://www.barrios.com/), [Team Noname](https://github.com/4306-team-noname/barrios/wiki)
+* [Microchip](https://www.microchip.com/), [mDip](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/wiki)
 
 ### Fall 2022 Projects
 * [Donaldson](https://www.donaldson.com/), [Twitter Sentiment Analysis](https://github.com/agarcia169/4306-Donaldson-Project)
