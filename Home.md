@@ -26,6 +26,7 @@
 * [Shannon](https://www.shannonhealth.com/), [Team Understood](https://github.com/bturney1/Understood-ShannonProject/wiki)
 * [Barrios](https://www.barrios.com/), [To The Moon!](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/wiki)
 * [Barrios](https://www.barrios.com/), [Team Noname](https://github.com/4306-team-noname/barrios/wiki)
+* [Barrios](https://www.barrios.com/), [The Revengers](https://github.com/Jcano-21/The-Revengers-Software-Engineering/wiki)
 * [Microchip](https://www.microchip.com/), [mDip](https://github.com/LightTheBlues/uDip-Micro-Chip-Project/wiki)
 
 ### Fall 2022 Projects
