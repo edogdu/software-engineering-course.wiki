@@ -23,6 +23,10 @@
 * [GitHub Project Roadmap](https://github.com/github/roadmap/projects?query=is%3Aopen)
 
 ### Fall 2022 Projects
+* [Shannon](https://www.shannonhealth.com/), [Team Understood](https://github.com/bturney1/Understood-ShannonProject/wiki)
+* [Barrios](https://www.barrios.com/), [To The Moon!](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/wiki)
+
+### Fall 2022 Projects
 * [Donaldson](https://www.donaldson.com/), [Twitter Sentiment Analysis](https://github.com/agarcia169/4306-Donaldson-Project)
 * [Donaldson](https://www.donaldson.com/), [Facebook Sentiment Analysis](https://github.com/soot0-JoshR/Facebook-Sentiment-Analysis-Public/wiki)
 * [Donaldson](https://www.donaldson.com/), [YouTube Sentiment Analysis](https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/wiki)
