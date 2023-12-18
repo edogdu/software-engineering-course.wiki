@@ -23,6 +23,7 @@
 * [GitHub Project Roadmap](https://github.com/github/roadmap/projects?query=is%3Aopen)
 
 ### Fall 2023 Projects
+* [Shannon](https://www.shannonhealth.com/), [Buccaneers](https://github.com/joshschwing/Shannon_Project_Bucaneers/wiki)
 * [Shannon](https://www.shannonhealth.com/), [Team Understood](https://github.com/bturney1/Understood-ShannonProject/wiki)
 * [Barrios](https://www.barrios.com/), [To The Moon!](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/wiki)
 * [Barrios](https://www.barrios.com/), [Team Noname](https://github.com/4306-team-noname/barrios/wiki)
